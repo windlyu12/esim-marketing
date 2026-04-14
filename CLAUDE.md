@@ -1,55 +1,70 @@
-# GoEsim Marketing Project — Claude Code Instructions
+# GoEsim — Project Instructions
 
-## Project Identity
+## Project Identity & Scope
 
-**GoEsim** — eSIM service for inbound international travelers to Vietnam. Instant QR activation, 3-carrier coverage (Viettel, MobiFone, Vinaphone), easiest UX positioning.
+**GoEsim** — eSIM service for inbound international business travelers to Vietnam. Evidence-backed research complete. Strategic positioning (Hypothesis A vs B) pending user decision. Supply model = reseller via Viettel/MobiFone wholesale (no MVNO license required initially). English-primary website; Korean landing page as secondary tier.
 
-**Status:** Pre-launch / Early-stage (brand not finalized, product offer TBD, no brand assets yet)
+**Research foundation:** 5 complete reports in `plans/reports/` document market (21.2M+ arrivals 2025), 10 competitors, pricing, regulatory, personas.
 
-**GitHub:** https://github.com/windlyu12/esim-marketing
+**GitHub:** https://github.com/windlyu12/esim-marketing | **Status:** Pre-launch, post-research phase
 
 ## Current Phase
 
-- Brand identity: NOT STARTED (logo, colors, fonts TBD)
-- Product offering: IN RESEARCH (plan variants, pricing TBD)
-- Website: IN BUILD (staging only)
-- Marketing foundation: NOT STARTED
+- ✅ Research complete (5 reports, evidence-backed data)
+- ✅ Persona persona decision (Business Traveler PRIMARY, not Digital Nomad/Backpacker)
+- ✅ Supply model chosen (Reseller, not MVNO)
+- ✅ Source market strategy (English primary + Korean secondary)
+- 🔄 Product tiers (Standard $22-27, Plus $45-55, Lite deferred)
+- TBD: Positioning (Hypothesis A: "Vietnam Business Travel Specialist" OR B: "Reliability-First Vietnam eSIM")
+- TBD: Brand identity, tagline, launch date
 
-## Key Constraints
+## Strategic Decisions (Authoritative — Override Defaults)
 
-- Budget: < $500/month
-- Content language: English-first (translate post-launch if needed)
-- Timeline: Launch date TBD
-- Market focus: Inbound travelers (Europe, US, Australia, East Asia)
+| Item | Decision | Implication |
+|------|----------|-------------|
+| **Persona priority** | Business Traveler | Premium-tier focus. Reliability > price. Dismiss researcher default personas. |
+| **Source markets** | English primary + Korean secondary | EN landing page first; add KR variant. Target business travelers + Korean corps. |
+| **Positioning** | Two hypotheses TBD by user | Present both A (specialist) and B (broader reliability) in PDR; don't force one. |
+| **Supply model** | Reseller, not MVNO | Fast launch via Viettel/MobiFone wholesale. Plan MVNO at 10K+ activations. |
+| **Budget reality** | < $500/mo | Organic-first 3 months: SEO, LinkedIn, partnerships. Defer paid ads. |
+
+## Channel Pivot (Business Traveler Focus)
+
+Researcher default (TikTok/Reddit/viral) **does NOT fit** business traveler. New channel priority:
+- ✅ LinkedIn (decision-maker outreach, founder-led posts)
+- ✅ SEO (high-intent: "vietnam esim business trip", "corporate invoice")
+- ✅ Corporate partnerships (TMCs, hotel concierge, business travel platforms)
+- ✅ Business travel publications (Business Traveller, Skift, Executive Traveler)
+- ⚠️ Klook/KKday (secondary, leisure-skewed)
+- ❌ TikTok viral (de-prioritize)
 
 ## Rules for Subagents
 
-1. **Follow global rules** in `~/.claude/rules/` and `~/.claude/CLAUDE.md`
-2. **Clarify TBD items with user** before assuming or inventing (personas, pricing, brand details)
-3. **Marketing content = English first** — all strategy docs, copy, content in English
-4. **Competitor anchor:** Airalo, Holafly, Nomad, Saily, Viettel (compare on UX/ease/support)
-5. **Positioning filter:** Every suggestion reinforces "easiest UX" — simplicity is our moat
-6. **No brand invention:** Do not propose colors, fonts, or brand values without user input
-7. **Measurement mindset:** Every tactic should be trackable (traffic, conversions, cost/user)
+1. **Use English for all marketing content** (canonical language; Korean only when explicitly scoped to KR)
+2. **Persona anchor = Business Traveler** — NOT nomad or backpacker
+3. **Research = canonical source** (`plans/reports/` has hard numbers; do NOT invent)
+4. **Two positioning hypotheses** — when generating copy, ask which (A or B) to lean
+5. **Supply = reseller model** — assume Viettel/MobiFone partnership, no MVNO migration discussion
+6. **Clarify TBDs** before assuming (tagline, brand, exact pricing tiers, launch date)
+7. **All numbers cited** — reference reports [R1-R5] inline; no invented data
 
-## Key Files & Folders
+## Key Files
 
-- **Canonical docs:** `./docs/` (project-overview-pdr.md, marketing-overview.md, project-roadmap.md)
-- **Legacy exploration:** `./research/`, `./business-plan/`, `./content/`, `./marketing/`, `./website/` — archive later, not current source of truth
-- **Reports:** `./plans/reports/` (for subagent summaries)
-- **Plans:** `./plans/` (implementation roadmaps)
+- `docs/project-overview-pdr.md` — full PDR (market, TAM, personas, competitive, positioning hypotheses)
+- `docs/marketing-overview.md` — strategy (channels, budget, content pillars, campaigns)
+- `docs/project-roadmap.md` — milestones, dependencies, 30/60/90 day plan
+- `plans/reports/` — 5 research reports (R1-R5, authoritative data source)
 
-## Questions to Resolve (TBD Items)
+## Unresolved TBDs (Block Next Phase)
 
-See `docs/project-overview-pdr.md` → Known Open Questions section for detailed list.
+- **Positioning:** Hypothesis A ("Vietnam Business Travel Specialist") or B ("Reliability-First Vietnam eSIM")? [User decision in PAD session]
+- **Tagline:** One-liner for campaigns?
+- **Launch date:** Target month for go-live?
+- **Brand visual identity:** Logo, colors, fonts?
+- **Korean launch timing:** Concurrent or 3-month delay?
 
-**Quick summary:**
-- Tagline / brand voice
-- Product plan variants (data amounts, prices)
-- Persona profiles (confirm geography + use-case)
-- Launch date (work backward from this)
-- Brand identity (logo, color palette, typography)
+## Next Steps
 
-## Next Step
-
-Read `docs/project-overview-pdr.md` for full PDR. Run `/persona` skill to build audience profiles once research data available.
+1. User reviews PDR + chooses positioning hypothesis
+2. Resolve tagline + launch date
+3. Kick off Phase 1 (brand + website MVP + wholesale negotiations)
